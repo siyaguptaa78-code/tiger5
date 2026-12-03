@@ -1,0 +1,177 @@
+.breeds-hero {
+  padding: 34px;
+  margin-bottom: 30px;
+}
+
+.breeds-controls {
+  margin-top: 22px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.search-box {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 16px;
+  border-radius: 18px;
+  min-width: 260px;
+  flex: 1;
+  max-width: 380px;
+}
+
+.search-box input {
+  border: none;
+  background: transparent;
+  outline: none;
+  width: 100%;
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  color: var(--text-primary);
+}
+
+.filter-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.filter-pill {
+  padding: 9px 16px;
+  border-radius: 16px;
+  border: 1.5px solid rgba(255, 255, 255, 0.9);
+  background: rgba(255, 255, 255, 0.65);
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 0.86rem;
+  color: var(--text-secondary);
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.filter-pill.active {
+  background: linear-gradient(135deg, #ff6b1a, #ff944d);
+  color: #fff;
+  box-shadow: 0 6px 14px rgba(255, 107, 26, 0.28);
+}
+
+.breeds-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.breed-card {
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.breed-card-img {
+  position: relative;
+  height: 220px;
+  overflow: hidden;
+}
+
+.breed-card-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.cat-badge {
+  position: absolute;
+  bottom: 12px;
+  left: 12px;
+  padding: 5px 12px;
+  border-radius: 999px;
+  font-size: 0.74rem;
+  font-weight: 700;
+  color: #fff;
+  background: rgba(28, 25, 23, 0.72);
+  backdrop-filter: blur(8px);
+}
+
+.breed-card-body {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  flex: 1;
+}
+
+.breed-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.pop-tag {
+  font-size: 0.76rem;
+  color: var(--text-secondary);
+  font-weight: 600;
+}
+
+.breed-desc {
+  font-size: 0.91rem;
+  color: var(--text-secondary);
+}
+
+.breed-specs-mini {
+  margin-top: auto;
+  padding-top: 8px;
+  font-size: 0.84rem;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.comparison-wrap {
+  margin-top: 44px;
+  padding: 30px;
+}
+
+.table-scroll {
+  overflow-x: auto;
+  margin-top: 16px;
+}
+
+.breed-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 680px;
+}
+
+.breed-table th,
+.breed-table td {
+  padding: 12px 14px;
+  text-align: left;
+  border-bottom: 1px solid rgba(28, 25, 23, 0.08);
+  font-size: 0.9rem;
+}
+
+.breed-table th {
+  font-family: var(--font-display);
+  color: var(--text-primary);
+  background: rgba(255, 107, 26, 0.08);
+}
+
+@media (max-width: 1024px) {
+  .breeds-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .breeds-hero {
+    padding: 22px;
+  }
+  .breeds-grid {
+    grid-template-columns: 1fr;
+  }
+}

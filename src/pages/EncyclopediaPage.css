@@ -1,0 +1,81 @@
+.ency-hero {
+  padding: 34px;
+  margin-bottom: 28px;
+}
+
+.ency-sections {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+.ency-card {
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.ency-card h2 {
+  font-size: 1.5rem;
+}
+
+.ency-subtitle {
+  color: var(--brand-orange);
+  font-weight: 700;
+  font-size: 0.92rem;
+}
+
+.ency-highlights {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.highlight-box {
+  padding: 12px 14px;
+  border-radius: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.highlight-box span {
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+  font-weight: 600;
+}
+
+.highlight-box strong {
+  font-size: 0.9rem;
+}
+
+.ency-paragraphs {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+}
+
+.ency-footer-cta {
+  margin-top: 32px;
+  padding: 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+@media (max-width: 900px) {
+  .ency-sections {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 520px) {
+  .ency-highlights {
+    grid-template-columns: 1fr;
+  }
+}
